@@ -1,0 +1,15 @@
+ETAPA 3 - CONFERÊNCIA DOS ARQUIVOS
+
+Arquivos incluídos:
+intervalos_confianca_95.csv
+wild_cluster_bootstrap.csv
+comparacao_tendencias_UF.csv
+avaliacao_fora_amostra.csv
+medias_anuais_previsoes.csv
+previsoes_por_UF.csv
+base_regressao_lag1.csv
+grafico_validacao_fora_amostra.png
+Untitled7.ipynb
+
+Arquivos não encontrados:
+Nenhum
