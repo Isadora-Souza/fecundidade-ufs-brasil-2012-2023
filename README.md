@@ -15,9 +15,9 @@ Análise das associações entre taxa de fecundidade geral (TFG) e escolaridade 
 
 ```text
 artigo/             Artigo da Etapa 3 em PDF e Word
-notebooks/          Notebook Jupyter/Google Colab original (a adicionar)
-dados/processados/  Bases CSV utilizadas na modelagem (a adicionar)
-resultados/         Tabelas e figuras geradas no Colab (a adicionar)
+notebooks/          Notebook Jupyter/Google Colab original
+dados/processados/  Bases CSV utilizadas na modelagem 
+resultados/         Tabelas e figuras geradas no Colab
 documentacao/       Documentos auxiliares e informações sobre dados
 README.md           Documentação deste repositório
 requirements.txt    Bibliotecas Python empregadas no trabalho
@@ -49,7 +49,7 @@ A validação fora da amostra utiliza 2013–2021 para treinamento e 2022–2023
 4. Abra o arquivo `.ipynb` em `notebooks/` e execute as células na ordem, ajustando apenas os caminhos locais quando necessário.
 5. Compare as saídas produzidas com as tabelas e figuras do artigo e da pasta `resultados/`.
 
-**Estado do pacote:** o artigo e esta documentação estão presentes. O notebook original, as bases CSV e as figuras ainda precisam ser adicionados para que o repositório possa ser considerado integralmente reproduzível. Não foi realizada uma execução independente em ambiente limpo.
+Todos os arquivos já foram adicionados ao repositório
 
 ## Resultados em destaque
 
