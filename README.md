@@ -111,9 +111,9 @@ Microdados extensos podem ser acessados diretamente nas fontes oficiais. Para ga
 
 ## Declaração de uso de inteligência artificial generativa
 
-O **ChatGPT, desenvolvido pela OpenAI, foi a única ferramenta de inteligência artificial generativa utilizada como apoio** à elaboração deste trabalho.
+O **ChatGPT, desenvolvido pela OpenAI, foi a ferramenta de inteligência artificial generativa utilizada como apoio** à elaboração deste trabalho.
 
-Seu uso compreendeu o planejamento e a organização das etapas da pesquisa, o apoio à elaboração, revisão e depuração de códigos Python, a discussão metodológica, a interpretação preliminar de resultados, a revisão da redação científica, a adequação da estrutura do artigo e a preparação dos materiais de apresentação.
+Seu uso compreendeu a organização das etapas da pesquisa, o apoio à elaboração e revisão de códigos Python, a revisão da redação científica e a adequação da estrutura do artigo.
 
 A utilização da ferramenta não substitui a verificação das fontes, a execução dos procedimentos computacionais nem a validação dos resultados. A responsabilidade pelo conteúdo apresentado e pela conferência dos dados, códigos e interpretações permanece com a autora.
 
